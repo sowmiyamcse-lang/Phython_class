@@ -1,0 +1,11 @@
+﻿**Artificial Intelligence (AI) is like a computer “brain” that can learn and make decisions, kind of how humans do.**  
+
+- **What it does:** It looks at lots of data (pictures, words, numbers, etc.), finds patterns, and then uses those patterns to do things on its own—like recognizing faces in photos, translating languages, suggesting movies, or playing games.  
+
+- **How it learns:** Most AI uses a method called *machine learning*. Think of it as teaching a child with examples: show the AI many pictures of cats and dogs, label each one, and eventually it gets good enough to tell a new picture apart on its own.  
+
+- **Why it’s useful:** Because it can handle repetitive or huge‑scale tasks faster than people, and it can spot patterns that are hard for us to see. This helps in many areas—medicine (detecting diseases), transportation (self‑driving cars), customer service (chatbots), and even everyday apps (smartphone voice assistants).  
+
+- **Limits:** AI isn’t truly “smart” like a human. It only knows what it was trained on, can make mistakes, and doesn’t have feelings or common‑sense understanding.  
+
+In short, AI is a set of computer techniques that let machines learn from data and perform tasks that normally require human intelligence.

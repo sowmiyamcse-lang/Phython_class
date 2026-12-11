@@ -1,0 +1,17 @@
+﻿Chat Turn 1:
+Use a `for` loop to iterate over each item in the list, and you can process or print each element inside the loop.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Add a conditional inside the loop that checks the first letter with `startswith('m')`, and print only those that match.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)      # prints: milk, maggi, mushroom
+```

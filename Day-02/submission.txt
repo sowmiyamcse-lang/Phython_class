@@ -1,0 +1,28 @@
+# Day 02 – Support-Ticket Classifier Submission
+
+## 1. Prompts Used
+
+### Zero-Shot Prompt
+```text
+Classify the customer support ticket into exactly one category: Billing, Technical, or Account. Reply with only the category name.
+```
+
+### Few-Shot Prompt
+```text
+Classify the customer support ticket into exactly one category: Billing, Technical, or Account. Reply with only the category name.
+
+Examples:
+Ticket: 'I need a refund for an accidental renewal.' -> Billing
+Ticket: 'The export button throws a 500 error in Chrome.' -> Technical
+Ticket: 'I forgot my password and cannot sign in.' -> Account
+```
+
+## 2. Routing Scores
+- **Zero-Shot Score:** `5/5` (`Day-02/compare_output.txt`)
+- **Few-Shot Score:** `5/5` (`Day-02/compare_output.txt`)
+
+## 3. JSON Template Score
+- **Valid JSON Score:** `5/5` (`Day-02/jsonTest_output.txt`)
+
+## 4. Key Limitation
+A 5-ticket evaluation set is too small to surface ambiguous or overlapping tickets (such as an account lock triggered by a billing failure or app crash). In addition, LLMs may wrap JSON output in markdown code fences (` ```json ... ``` `) unless post-processing or structured-output enforcement is applied.

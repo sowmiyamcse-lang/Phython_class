@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "text": "My credit card was billed twice for the same annual renewal invoice.",
+    "label": "Billing"
+  },
+  {
+    "id": 2,
+    "text": "The mobile app freezes on the splash screen right after updating to v4.2.",
+    "label": "Technical"
+  },
+  {
+    "id": 3,
+    "text": "I lost access to my authenticator app and need to recover my profile.",
+    "label": "Account"
+  },
+  {
+    "id": 4,
+    "text": "Where can I download my tax invoice for last month's subscription payment?",
+    "label": "Billing"
+  },
+  {
+    "id": 5,
+    "text": "Please update the primary username and recovery phone number on my profile.",
+    "label": "Account"
+  }
+]
